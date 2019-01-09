@@ -6,7 +6,7 @@ Users integration with API.
 
 ## User Register
 
-#### GET | /auth/register?email=<email>&login=<login>&password=<password>
+#### GET | /auth/register?email=email&login=login&password=password
 
 ##### Parameters
 - email | string, req
