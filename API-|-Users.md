@@ -31,6 +31,8 @@ Users integration with API.
 
 ##### Returns
 
+Users with this credentials as JSON ex:
+
 ```
 {
   "id": 1,
